@@ -1,83 +1,71 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="29.2.7">
   <diagram name="ページ1" id="B6zYHQYa7Xy0F2sKIzxe">
-    <mxGraphModel dx="1919" dy="628" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="none" math="0" shadow="0">
+    <mxGraphModel dx="1237" dy="712" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="none" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="3RrYIEKTAxgOnqBrhtrp-11" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="-50" y="180" as="sourcePoint" />
-            <mxPoint x="260" y="180" as="targetPoint" />
+        <mxCell id="OljxRS_KN1T4xMdgYQER-46" edge="1" parent="1" source="OljxRS_KN1T4xMdgYQER-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="OljxRS_KN1T4xMdgYQER-45" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OljxRS_KN1T4xMdgYQER-48" edge="1" parent="1" source="OljxRS_KN1T4xMdgYQER-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="OljxRS_KN1T4xMdgYQER-47" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OljxRS_KN1T4xMdgYQER-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="生成された問題" vertex="1">
+          <mxGeometry height="60" width="120" x="1090" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="OljxRS_KN1T4xMdgYQER-23" edge="1" parent="1" source="OljxRS_KN1T4xMdgYQER-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="OljxRS_KN1T4xMdgYQER-20">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="380" y="300" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="3RrYIEKTAxgOnqBrhtrp-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="生成条件を入力" vertex="1">
-          <mxGeometry height="30" width="110" x="40" y="150" as="geometry" />
+        <mxCell id="OljxRS_KN1T4xMdgYQER-31" edge="1" parent="1" source="OljxRS_KN1T4xMdgYQER-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="OljxRS_KN1T4xMdgYQER-30" value="">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="3RrYIEKTAxgOnqBrhtrp-17" connectable="0" parent="1" style="group" value="" vertex="1">
-          <mxGeometry height="450" width="120" x="200" y="60" as="geometry" />
+        <mxCell id="OljxRS_KN1T4xMdgYQER-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="AOJ ジャッジデータ" vertex="1">
+          <mxGeometry height="60" width="120" x="500" y="80" as="geometry" />
         </mxCell>
-        <mxCell id="3RrYIEKTAxgOnqBrhtrp-3" parent="3RrYIEKTAxgOnqBrhtrp-17" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="60" width="120" as="geometry" />
-        </mxCell>
-        <mxCell id="3RrYIEKTAxgOnqBrhtrp-4" parent="3RrYIEKTAxgOnqBrhtrp-17" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="フロントエンド" vertex="1">
-          <mxGeometry height="30" width="120" y="60" as="geometry" />
-        </mxCell>
-        <mxCell id="3RrYIEKTAxgOnqBrhtrp-16" edge="1" parent="3RrYIEKTAxgOnqBrhtrp-17" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="3RrYIEKTAxgOnqBrhtrp-4" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="60" y="450" as="sourcePoint" />
-            <mxPoint x="70" y="120" as="targetPoint" />
+        <mxCell id="OljxRS_KN1T4xMdgYQER-43" edge="1" parent="1" source="OljxRS_KN1T4xMdgYQER-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="OljxRS_KN1T4xMdgYQER-33" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="530" y="270" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="3RrYIEKTAxgOnqBrhtrp-18" connectable="0" parent="1" style="group" value="" vertex="1">
-          <mxGeometry height="430" width="60" x="-80" y="60" as="geometry" />
+        <mxCell id="OljxRS_KN1T4xMdgYQER-44" edge="1" parent="1" source="OljxRS_KN1T4xMdgYQER-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="OljxRS_KN1T4xMdgYQER-39">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="3RrYIEKTAxgOnqBrhtrp-10" connectable="0" parent="3RrYIEKTAxgOnqBrhtrp-18" style="group" value="" vertex="1">
-          <mxGeometry height="90" width="60" as="geometry" />
+        <mxCell id="OljxRS_KN1T4xMdgYQER-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="問題の条件" vertex="1">
+          <mxGeometry height="60" width="120" x="120" y="240" as="geometry" />
         </mxCell>
-        <mxCell id="TBsE-V0YJ-XBt-dgP0_j-1" parent="3RrYIEKTAxgOnqBrhtrp-10" style="shape=actor;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="60" width="40" x="10" as="geometry" />
+        <mxCell id="OljxRS_KN1T4xMdgYQER-34" edge="1" parent="1" source="OljxRS_KN1T4xMdgYQER-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="OljxRS_KN1T4xMdgYQER-33" value="">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="3RrYIEKTAxgOnqBrhtrp-1" parent="3RrYIEKTAxgOnqBrhtrp-10" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ユーザー" vertex="1">
-          <mxGeometry height="30" width="60" y="60" as="geometry" />
+        <mxCell id="OljxRS_KN1T4xMdgYQER-30" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="最大の誤謬の種類" vertex="1">
+          <mxGeometry height="60" width="120" x="700" y="80" as="geometry" />
         </mxCell>
-        <mxCell id="3RrYIEKTAxgOnqBrhtrp-15" edge="1" parent="3RrYIEKTAxgOnqBrhtrp-18" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="3RrYIEKTAxgOnqBrhtrp-1" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="30" y="430" as="sourcePoint" />
-            <mxPoint x="20" y="150" as="targetPoint" />
+        <mxCell id="OljxRS_KN1T4xMdgYQER-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;ul&gt;&lt;li&gt;WA: 論理エラー&lt;/li&gt;&lt;li&gt;TLE: アルゴリズム効率&lt;/li&gt;&lt;li&gt;CE: 構文エラー&lt;/li&gt;&lt;li&gt;RE: 実行時エラー&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="100" width="170" x="700" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="OljxRS_KN1T4xMdgYQER-33" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="生成プロンプト" vertex="1">
+          <mxGeometry height="60" width="120" x="890" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="OljxRS_KN1T4xMdgYQER-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;ul&gt;&lt;li&gt;問題形式&lt;/li&gt;&lt;li&gt;問題ジャンル&lt;/li&gt;&lt;li&gt;問題数&lt;/li&gt;&lt;li&gt;選択肢の数&lt;/li&gt;&lt;li&gt;正解の数&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="110" width="120" x="120" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="OljxRS_KN1T4xMdgYQER-41" edge="1" parent="1" source="OljxRS_KN1T4xMdgYQER-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="OljxRS_KN1T4xMdgYQER-24" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="760" y="290" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="3RrYIEKTAxgOnqBrhtrp-21" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="260" y="200" as="sourcePoint" />
-            <mxPoint x="560" y="200" as="targetPoint" />
-          </mxGeometry>
+        <mxCell id="OljxRS_KN1T4xMdgYQER-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ジャンルに対応したAOJトピック" vertex="1">
+          <mxGeometry height="60" width="120" x="300" y="80" as="geometry" />
         </mxCell>
-        <mxCell id="3RrYIEKTAxgOnqBrhtrp-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="条件をクエリパラメータとして渡す" vertex="1">
-          <mxGeometry height="30" width="200" x="310" y="170" as="geometry" />
+        <mxCell id="OljxRS_KN1T4xMdgYQER-45" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="完了" vertex="1">
+          <mxGeometry height="60" width="120" x="1290" y="240" as="geometry" />
         </mxCell>
-        <mxCell id="3RrYIEKTAxgOnqBrhtrp-23" connectable="0" parent="1" style="group" value="" vertex="1">
-          <mxGeometry height="500" width="120" x="500" y="60" as="geometry" />
+        <mxCell id="OljxRS_KN1T4xMdgYQER-49" edge="1" parent="1" source="OljxRS_KN1T4xMdgYQER-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="OljxRS_KN1T4xMdgYQER-33">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="3RrYIEKTAxgOnqBrhtrp-6" parent="3RrYIEKTAxgOnqBrhtrp-23" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="60" width="120" as="geometry" />
-        </mxCell>
-        <mxCell id="3RrYIEKTAxgOnqBrhtrp-7" parent="3RrYIEKTAxgOnqBrhtrp-23" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="バックエンド" vertex="1">
-          <mxGeometry height="30" width="120" y="60" as="geometry" />
-        </mxCell>
-        <mxCell id="3RrYIEKTAxgOnqBrhtrp-20" edge="1" parent="3RrYIEKTAxgOnqBrhtrp-23" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="3RrYIEKTAxgOnqBrhtrp-7" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="60" y="500" as="sourcePoint" />
-            <mxPoint x="160" y="70" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="3RrYIEKTAxgOnqBrhtrp-24" connectable="0" parent="1" style="group" value="" vertex="1">
-          <mxGeometry height="100.35533905932738" width="70.71067811865487" x="827.0046609406726" y="49.64466094067262" as="geometry" />
-        </mxCell>
-        <mxCell id="3RrYIEKTAxgOnqBrhtrp-8" parent="3RrYIEKTAxgOnqBrhtrp-24" style="shape=switch;whiteSpace=wrap;html=1;direction=south;rotation=45;" value="" vertex="1">
-          <mxGeometry height="50" width="50" x="10.355339059327434" y="10.355339059327378" as="geometry" />
-        </mxCell>
-        <mxCell id="3RrYIEKTAxgOnqBrhtrp-9" parent="3RrYIEKTAxgOnqBrhtrp-24" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Gemini" vertex="1">
-          <mxGeometry height="30" width="60" x="5.355339059327434" y="70.35533905932738" as="geometry" />
+        <mxCell id="OljxRS_KN1T4xMdgYQER-47" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="ユーザーからのフィードバック" vertex="1">
+          <mxGeometry height="60" width="120" x="1090" y="380" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
